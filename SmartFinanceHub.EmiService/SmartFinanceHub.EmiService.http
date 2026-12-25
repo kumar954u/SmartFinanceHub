@@ -1,0 +1,10 @@
+@SmartFinanceHub.EmiService_HostAddress = http://localhost:5135
+
+POST {{SmartFinanceHub.EmiService_HostAddress}}/api/Emi/calculate
+Content-Type: application/json
+{
+  "amount":100000,
+  "rate":10,
+  "months":60
+}
+###

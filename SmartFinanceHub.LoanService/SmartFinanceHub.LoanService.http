@@ -1,0 +1,13 @@
+@SmartFinanceHub.LoanService_HostAddress = https://localhost:7078
+
+POST {{SmartFinanceHub.LoanService_HostAddress}}/api/Loan/check-elegibility
+Content-Type: application/json
+{
+  "monthlyIncome":80000,
+  "existingEmi":5000,
+  "amount":500000,
+  "rate":10,
+  "months":60
+}
+
+###
