@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="SmartFinanceHub.ApiGateway/SmartFinanceHub.ApiGateway.csproj" />
   <Project Path="SmartFinanceHub.Core/SmartFinanceHub.Core.csproj" />
   <Project Path="SmartFinanceHub.EmiService/SmartFinanceHub.EmiService.csproj" />
   <Project Path="SmartFinanceHub.LoanService/SmartFinanceHub.LoanService.csproj" />

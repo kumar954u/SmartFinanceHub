@@ -1,0 +1,6 @@
+@SmartFinanceHub.ApiGateway_HostAddress = http://localhost:5059
+
+GET {{SmartFinanceHub.ApiGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
